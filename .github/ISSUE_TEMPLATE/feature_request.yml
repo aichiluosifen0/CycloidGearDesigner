@@ -1,0 +1,37 @@
+name: Feature request
+description: Suggest a focused improvement for CycloidGear Designer
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: Describe the engineering or usability problem, not only the proposed implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or constraints
+  - type: textarea
+    id: validation
+    attributes:
+      label: How should the result be verified?
+      description: Include mathematical checks, tests, or expected user-visible behavior where applicable.
+    validations:
+      required: true
+  - type: checkboxes
+    id: sensitive
+    attributes:
+      label: Data and scope
+      options:
+        - label: This request does not require publishing credentials, private data, or confidential designs.
+          required: true
